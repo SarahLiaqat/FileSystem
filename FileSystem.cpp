@@ -38,3 +38,11 @@ void FileSystem::ls() {
         cout << endl;
     }
 }
+string FileSystem::pwd() {
+    if (current == root) return "/";
+
+    string path = "";
+    for (Node* n = current; n != root; n = n->parent)   // chalte jao upar
+        path = "/" + n->name + path;
+    return path;
+}

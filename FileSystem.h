@@ -16,6 +16,7 @@ public:
     void mkdir(string name);
     void cd(string path);
     void ls();
+    string pwd();
 
     // Eman
     Node* resolve(string path);   // returns nullptr if not found
