@@ -39,6 +39,7 @@ int main() {
         "rm <path>         delete\n"
         "mv <from> <to>    move\n"
         "history           past commands\n"
+        "pwd               show current path\n"
         "help              show this menu\n"
         "exit              quit";
 
@@ -65,6 +66,7 @@ int main() {
         else if (cmd == "rm")      { fs.rm(a);          color = YELLOW; }
         else if (cmd == "mv")      { fs.mv(a, b);       color = MAGENTA; }
         else if (cmd == "history") { fs.showHistory();  color = WHITE; }
+        else if (cmd == "pwd")     { cout << fs.pwd(); color = WHITE; }
         else if (cmd == "help")    { cout << menu; }
         else { cout << "Unknown command. Type help."; color = RED; }
 
